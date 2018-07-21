@@ -12,7 +12,6 @@ if (selection && selection.rangeCount > 0) {
     const range = selection.getRangeAt(0);
     if (range) {
         const rangeRepresentation = rangee.serializeAtomic(range);
-        console.log(rangeRepresentation);
         rangeRepresentationStorage.push(rangeRepresentation);
         selection.removeAllRanges();
     }
