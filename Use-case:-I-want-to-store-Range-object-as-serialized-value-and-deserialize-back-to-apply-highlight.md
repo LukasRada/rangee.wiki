@@ -15,7 +15,9 @@ if (selection && selection.rangeCount > 0) {
         rangeRepresentationStorage.push(rangeRepresentation);
         selection.removeAllRanges();
     }
+    // ...
     // reload html document
+    // ...
     rangeRepresentationStorage.forEach(rangeRepresentation => {
         const ranges = rangee.deserilaizeAtomic(rangeRepresentation);
         ranges.forEach(range => {
