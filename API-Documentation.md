@@ -1,4 +1,3 @@
-## rangee methods
 ### Serialization
 #### `rangee.serialize(range: Range): string`
 Returns serialized, compressed and encoded representation of Range object.
